@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef6fb;
+}
+
+.container {
+  max-width: 760px;
+  margin: auto;
+  padding: 20px;
+}
+
+.search-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input,
+button {
+  padding: 10px;
+  font-size: 15px;
+}
+
+.icon {
+  width: 20px;
+  vertical-align: middle;
+}
+
+.weather-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+.error {
+  color: red;
+}
